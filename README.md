@@ -1,11 +1,11 @@
-# Web Tools
+ Web Tools
 [![Downloads](https://img.shields.io/github/downloads/BlindZoneApps/web-tools-apk/total.svg?color=blue?style=flat)](https://BlindZoneApps/web-tools-apk/releases/latest) [![Version](https://img.shields.io/github/v/release/BlindZoneApps/web-tools-apk??color=bluelabel=version)](https://BlindZoneApps/web-tools-apk/releases)
 
 Web Tools is a powerful set of network utilities for managing servers, testing websites and diagnosing connectivity issues — right from your Android device.
 
 Download web tools apk
 
-[<img src="https://github.com/user-attachments/assets/3811fb3b-3817-4384-b116-5815283964c8" alt="Get it on GitHub" height="80">](https://github.com/BlindZoneApps/web-tools-apk/releases/latest)
+[<img src="https://github.com/user-attachments/assets/3811fb3b-3817-4384-b116-5815283964c8" alt="Get it on GitHub" \height="80">](https://github.com/BlindZoneApps/web-tools-apk/releases/latest)
 [<img src="https://github.com/user-attachments/assets/9abc74de-aca6-4975-b1c0-8689a881aa21" alt="Get it on Google Play" height="80">](https://play.google.com/store/apps/details?id=webtools.ddm.com.webtools)
 
 ## Features
